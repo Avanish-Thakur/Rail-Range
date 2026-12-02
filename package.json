@@ -1,0 +1,16 @@
+{
+  "name": "rail-range",
+  "version": "2.0.0",
+  "description": "Mumbai Local Ticket Booking and Smart Payment System",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "prom-client": "^15.1.3"
+  }
+}
